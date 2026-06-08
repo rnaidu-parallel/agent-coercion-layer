@@ -1,0 +1,23 @@
+{
+  "name": "agent-coercion-layer",
+  "version": "0.1.0",
+  "private": false,
+  "description": "When you swap models in a production agent, their output shapes differ. A tiny harness that shows what differs across models, plus a transparent coercion layer that absorbs it.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "eval": "tsx src/run.ts",
+    "coerce": "tsx src/coerce-demo.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^1.0.0",
+    "ai": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
